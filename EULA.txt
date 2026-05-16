@@ -1,0 +1,48 @@
+CSV Viewer End User License Agreement (EULA)
+
+Effective date: 2026-05-12
+Licensor: Shikou Core
+Product: CSV Viewer — Cross-Platform CSV Viewer and Editor
+
+By downloading, installing, or using CSV Viewer, you agree to this EULA.
+
+1. License grant
+Shikou Core grants you a limited, non-exclusive, non-transferable, revocable
+license to use official CSV Viewer binaries for free.
+
+2. Ownership
+CSV Viewer is proprietary software. All intellectual property rights,
+including source code, binaries, assets, names, logos, and branding,
+remain exclusively with Shikou Core.
+
+3. Restrictions
+You may not, without prior written permission from Shikou Core:
+- modify, adapt, translate, or create derivative works;
+- reverse engineer, decompile, or disassemble, except where required by law;
+- redistribute, mirror, repackage, resell, rent, lease, or sublicense the product;
+- remove or alter copyright, trademark, or proprietary notices;
+- use Shikou Core branding in a way that implies endorsement.
+
+4. Distribution
+Only Shikou Core may publish official release packages and installation files.
+Any third-party redistribution requires written permission.
+
+5. Updates
+Shikou Core may release updates, change features, or discontinue the product
+at any time without obligation.
+
+6. Warranty disclaimer
+The product is provided "AS IS" without warranties of any kind, express or implied,
+including merchantability, fitness for a particular purpose, and non-infringement.
+
+7. Limitation of liability
+To the maximum extent permitted by law, Shikou Core is not liable for any direct,
+indirect, incidental, special, exemplary, or consequential damages arising from
+use or inability to use the product.
+
+8. Termination
+This license terminates automatically if you violate this EULA.
+Upon termination, you must stop using the product and remove all copies in your possession.
+
+CSV Viewer
+Copyright (c) 2025-2026 Shikou Core. All rights reserved.
